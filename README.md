@@ -16,3 +16,5 @@ Comme ça, si on change d'API plus tard, seul le dossier `data` change.
 ```dart
 final ai = AiProviderImpl();
 await ai.generateText("Bonjour");
+
+`Auteur : Lee Andriamaholison`
